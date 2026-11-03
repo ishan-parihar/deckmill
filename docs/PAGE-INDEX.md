@@ -1,5 +1,5 @@
 ---
-verified: "7200ff3"
+verified: "41de83d"
 covers: "docs/**"
 ---
 
@@ -7,6 +7,7 @@ covers: "docs/**"
 
 | File | Status | Owns | Not for |
 |---|---|---|---|
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | LIVE | How a slide is built from a request, and why there is no browser in the pipeline | the full API surface (that is the code) |
 | [`AUDIT-REPORT.md`](AUDIT-REPORT.md) | LIVE | Deckmill Rust Port: Audit Report & Refactor Plan | — |
 | [`DESIGN-GUIDE.md`](DESIGN-GUIDE.md) | LIVE | Deckmill Design Guide | — |
 | [`RECORDS.md`](RECORDS.md) | LIVE | Records — decisions (AD) and regressions (RG) | — |

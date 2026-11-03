@@ -11,6 +11,7 @@ covers: "src/**"
 
 
 - [Page index](docs/PAGE-INDEX.md) — every active doc and the question it owns.
+- [Architecture](docs/ARCHITECTURE.md) — the pipeline end to end, and why there is no browser in it.
 
 **High-performance slide carousel generator** — CLI + MCP server for creating professional Instagram/LinkedIn/TikTok carousels as HTML → PNG.
 
