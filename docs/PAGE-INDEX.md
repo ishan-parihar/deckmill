@@ -1,6 +1,6 @@
 ---
-verified: "41de83d"
-covers: "docs/**"
+verified: "9be8240317749d42d6297cd0ef37fc11c6a09379"
+covers: "docs/ARCHITECTURE.md, docs/AUDIT-REPORT.md, docs/DESIGN-GUIDE.md, docs/RECORDS.md, docs/RUNBOOK.md, docs/audit/2026-08-01-SLIDE_TYPE_AUDIT.md, docs/handoff/STATE.md, docs/kb/ASKS.md, docs/kb/CLOSED.md, docs/kb/WORKLOG.md, docs/kb/feed.md, docs/plans/2026-07-22-plan.md, docs/rendering-engine-audit.md, docs/styling-architecture-v2.md, docs/styling-typologies-hierarchy.md, docs/superpowers/plans/2026-07-01-agentic-ux-qr-aspect-ratio-upgrade.md, docs/superpowers/plans/2026-07-01-aspect-ratio-composition-scaling.md, docs/superpowers/plans/2026-07-01-vectoric-carousel-scaling.md, docs/superpowers/plans/2026-07-02-litellm-proxy-setup.md, docs/superpowers/plans/2026-07-16-investigation-export-pipeline.md, docs/superpowers/plans/2026-07-16-ux-report-bugfix-plan.md, docs/superpowers/plans/2026-07-17-layout-fixes-and-dataviz-upgrade.md, docs/superpowers/plans/2026-07-20-full-scope-upgrade-and-edge-cases.md, docs/superpowers/plans/2026-07-20-slide-type-bugfixes.md, docs/superpowers/plans/2026-08-07-slide-body-auto-scaling.md, docs/superpowers/specs/2026-07-02-litellm-proxy-setup-design.md, docs/superpowers/specs/2026-07-22-pool-based-preset-composition-design.md, docs/superpowers/specs/2026-07-23-dataviz-utilization-fix.md"
 ---
 
 # Page index — every active doc, the question it owns
