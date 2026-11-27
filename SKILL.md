@@ -48,6 +48,7 @@ deckmill validate-design carousel.html
 | `deckmill preview-slide` | Render a single slide HTML to a PNG preview |
 | `deckmill recommend-colors` | Recommend color schemes from a primary color |
 | `deckmill render-carousel` | Assemble slide HTML objects into a full carousel HTML document |
+| `deckmill render-video` | Render a quote card over a moving background: deckmill renders the card, ffmpeg keys it onto a video (or a Ken-Burns still), then the command verifies its own output and fails loudly on green residue or missing text |
 | `deckmill session-setup` | Install the SessionStart hook so agents get a Deckmill dashboard at session start (AXI §7) |
 | `deckmill session-start` | Print the session-start dashboard (recent decks + validator health) — the SessionStart hook target |
 | `deckmill setup` | No-op (kept for CLI compat): the blitz renderer is embedded and needs no browser download |
@@ -55,6 +56,7 @@ deckmill validate-design carousel.html
 | `deckmill slide-info` | Get detailed info for a specific slide type |
 | `deckmill slide-types-for-context` | Get slide types recommended for a specific context |
 | `deckmill stock-image` | Search Pexels for stock photos to use as image_url / background_image |
+| `deckmill stock-video` | Download a Pexels stock VIDEO clip for `render-video --background`. One JSON line on stdout: {id, author, page_url, path, width, height, duration, bytes}. The file is a real MP4 on disk — a 5 MB clip cannot travel in argv as a data URI |
 | `deckmill test-full-scope` | Run an exhaustive full-scope test generating 24 carousels covering all archetypes, themes, and slide types |
 | `deckmill validate-composition` | Validate a carousel composition against arc structure and constraints |
 | `deckmill validate-design` | Validate carousel HTML for design issues |
