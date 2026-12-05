@@ -1,3 +1,8 @@
+---
+verified: "4a49fe506cb41cd52f86e9c6a617f5bde0205453"
+covers: "crates/**,design_tokens.json"
+---
+
 # Deckmill Styling Hierarchy — Formal Specification
 
 > Status: **PLAN — final review pending. No source edits.**

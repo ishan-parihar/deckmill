@@ -1,3 +1,8 @@
+---
+verified: "4a49fe506cb41cd52f86e9c6a617f5bde0205453"
+covers: "crates/**"
+---
+
 # Architecture
 
 **What this document is.** How deckmill turns a text request into a slide image,
