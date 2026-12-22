@@ -19,9 +19,30 @@ covers: "src/**"
 [![CI](https://github.com/ishan-parihar/deckmill/actions/workflows/ci.yml/badge.svg)](https://github.com/ishan-parihar/deckmill/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-1.8.0-purple.svg)](https://modelcontextprotocol.io)
-[![Tests](https://img.shields.io/badge/tests-192%20passing-brightgreen.svg)](https://github.com/ishan-parihar/deckmill)
+[![Tests](https://img.shields.io/badge/tests-229%20passing-brightgreen.svg)](https://github.com/ishan-parihar/deckmill)
 
 </div>
+
+---
+
+## Showcase
+
+Every slide below is a **real export** rendered by the embedded Blitz engine (stylo layout + vello-cpu raster) — no browser, no screenshots, no doctored images.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/previews/preview-hero.png" width="210" alt="Hero slide in dark editorial style with a gradient accent"><br/><b>hero</b> — dark editorial, gradient accent</td>
+    <td align="center"><img src="docs/previews/preview-chart.png" width="210" alt="Donut chart slide on a light card over a dark background"><br/><b>chart</b> — donut with legend</td>
+    <td align="center"><img src="docs/previews/preview-metric-grid.png" width="210" alt="Metric grid slide with a 2x2 grid of KPI cards"><br/><b>metric_grid</b> — KPI cards</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/previews/preview-funnel.png" width="210" alt="Funnel chart slide with a purple-to-cyan gradient"><br/><b>funnel_chart</b> — conversion funnel</td>
+    <td align="center"><img src="docs/previews/preview-image-headline.png" width="210" alt="Image headline slide with a city skyline photo and frosted-glass overlay"><br/><b>image_headline</b> — full-bleed photo</td>
+    <td align="center"><img src="docs/previews/preview-cta.png" width="210" alt="Call-to-action slide inviting comments"><br/><b>comment_cta</b> — conversion close</td>
+  </tr>
+</table>
+
+Browse the full interactive decks: [`all_types_carousel.html`](dist/all_types_carousel.html) · [`typology_viewer.html`](dist/typology_viewer.html) · [`random_styles_viewer.html`](dist/random_styles_viewer.html) · [`stress_test_master.html`](dist/stress_test_master.html)
 
 ---
 
@@ -47,30 +68,9 @@ covers: "src/**"
 | **Slide-type library** | ✅ 38 active types, design tokens + themes | ✅ templates | ⚠️ | ⚠️ |
 | **Deterministic output** | ✅ same HTML → same PNG | ⚠️ | ✅ | ⚠️ |
 | **Session design memory** | ✅ tokens persist across restarts | ✅ | ❌ | ❌ |
-| **Self-hosted binary** | ✅ single Rust binary, 192 tests | ❌ SaaS | ✅ | ✅ |
+| **Self-hosted binary** | ✅ single Rust binary, 229 tests | ❌ SaaS | ✅ | ✅ |
 
 Canva is a design *studio for humans*; Deckmill is a **deterministic slide factory for agents** — the same tokens, themes, and validation every run.
-
----
-
-## Showcase
-
-Every slide below is a **real export** rendered by the embedded Blitz engine (stylo layout + vello-cpu raster) — no browser, no screenshots, no doctored images.
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/previews/preview-hero.png" width="210" alt="Hero slide in dark editorial style with a gradient accent"><br/><b>hero</b> — dark editorial, gradient accent</td>
-    <td align="center"><img src="docs/previews/preview-chart.png" width="210" alt="Donut chart slide on a light card over a dark background"><br/><b>chart</b> — donut with legend</td>
-    <td align="center"><img src="docs/previews/preview-metric-grid.png" width="210" alt="Metric grid slide with a 2x2 grid of KPI cards"><br/><b>metric_grid</b> — KPI cards</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/previews/preview-funnel.png" width="210" alt="Funnel chart slide with a purple-to-cyan gradient"><br/><b>funnel_chart</b> — conversion funnel</td>
-    <td align="center"><img src="docs/previews/preview-image-headline.png" width="210" alt="Image headline slide with a city skyline photo and frosted-glass overlay"><br/><b>image_headline</b> — full-bleed photo</td>
-    <td align="center"><img src="docs/previews/preview-cta.png" width="210" alt="Call-to-action slide inviting comments"><br/><b>comment_cta</b> — conversion close</td>
-  </tr>
-</table>
-
-Browse the full interactive decks: [`all_types_carousel.html`](dist/all_types_carousel.html) · [`typology_viewer.html`](dist/typology_viewer.html) · [`random_styles_viewer.html`](dist/random_styles_viewer.html) · [`stress_test_master.html`](dist/stress_test_master.html)
 
 ---
 
