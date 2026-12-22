@@ -79,11 +79,14 @@ Canva is a design *studio for humans*; Deckmill is a **deterministic slide facto
 ### Install (pre-built binary)
 
 ```bash
-# Static musl binary (runs on any Linux, no dependencies) — grab from Releases:
-curl -fsSL https://github.com/ishan-parihar/deckmill/releases/download/v0.4.0/deckmill-x86_64-unknown-linux-musl \
-  -o ~/.local/bin/deckmill && chmod +x ~/.local/bin/deckmill
+# Pre-built binary — Linux x86_64 (glibc), from the v0.6.0 release:
+curl -fsSL https://github.com/ishan-parihar/deckmill/releases/download/v0.6.0/deckmill-x86_64-linux-gnu \
+  -o deckmill-x86_64-linux-gnu
+curl -fsSL https://github.com/ishan-parihar/deckmill/releases/download/v0.6.0/SHA256SUMS \
+  -o SHA256SUMS && sha256sum -c SHA256SUMS
+install -m 755 deckmill-x86_64-linux-gnu ~/.local/bin/deckmill
 
-# Or build from source:
+# macOS, aarch64, or other Linux — build from source:
 cargo install --git https://github.com/ishan-parihar/deckmill
 ```
 
