@@ -23,3 +23,6 @@ dist/*_test/compiled_*.json.tmp
 *.genome-tmp
 .genome/
 .claude/
+
+# built binaries and generated slide exports (purged from history)
+dist/
